@@ -13,7 +13,7 @@
 <!-- ============================ LINKS ============================ -->
 
 <p align="center">
-<a href="https://github.com/hoangtuanphong1a"><img src="./.github/assets/readme-aura-component-0-43368be8.svg" width="132" height="48" /></a><a href="https://www.linkedin.com/in/ho%C3%A0ng-tu%E1%BA%A5n-phong-787846376"><img src="./.github/assets/readme-aura-component-1-db7dd674.svg" width="142" height="48" /></a><a href="mailto:hoangtuanphong1a@gmail.com"><img src="./.github/assets/readme-aura-component-2-29aea19b.svg" width="122" height="48" /></a>
+<a href="https://github.com/hoangtuanphong1a"><img src="./.github/assets/readme-aura-component-0-43368be8.svg" width="132" height="48" /></a><a href="https://www.linkedin.com/in/ho%C3%A0ng-tu%E1%BA%A5n-phong-787846376"><img src="./.github/assets/readme-aura-component-1-db7dd674.svg" width="142" height="48" /></a><a href="mailto:hoangtuanphong1a@gmail.com"><img src="./.github/assets/readme-aura-component-2-ba0f82cc.svg" width="122" height="48" /></a>
 </p>
 
 <!-- ============================ GREETING ============================ -->
